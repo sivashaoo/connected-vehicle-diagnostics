@@ -3,6 +3,17 @@ Arduino Uno and DS18B20 temperature monitoring demonstration.
 
 ![Circuit diagram](hardware/circuit-diagram.svg)
 
+## Components Required
+
+| Quantity | Component | Purpose |
+| --- | --- | --- |
+| 1 | Arduino Uno | Controller |
+| 1 | DS18B20 three-wire probe rated for 5 V | Bench temperature input |
+| 1 | 4.7 kΩ resistor | Data pull-up |
+| 1 | LED and 330 Ω resistor | Alert |
+| 1 | USB cable / suitable USB power supply | Board power and programming |
+| As needed | Breadboard and jumper wires | Low-voltage bench connections |
+
 ## Features
 Temperature readings, normal/warning/critical/sensor-fault states, 3 °C hysteresis, alert LED and CSV serial output with uptime and fault transition counts.
 
